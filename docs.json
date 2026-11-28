@@ -1,0 +1,10 @@
+{
+  "name": "OneGTMLab.SalesCycleLength",
+  "description": ".NET library and dotnet tool: how many days won deals take to close, per segment: average, median, 75th percentile and longest, from a CSV of created and closed dates.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}

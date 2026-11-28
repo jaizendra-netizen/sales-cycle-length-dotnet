@@ -1,0 +1,9 @@
+deal_id,segment,created,closed,outcome
+D1,SMB,2026-01-05,2026-02-04,won
+D2,SMB,2026-01-10,2026-02-24,won
+D3,SMB,2026-02-01,2026-03-03,won
+D4,SMB,2026-02-10,2026-04-01,lost
+D5,Mid-market,2026-01-15,2026-04-15,won
+D6,Mid-market,2026-02-01,2026-05-06,won
+D7,Mid-market,2026-03-01,2026-06-29,won
+D8,Mid-market,2026-03-10,2026-05-09,lost
